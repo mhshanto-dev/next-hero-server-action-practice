@@ -1,0 +1,90 @@
+ [
+    {
+      "id": 1,
+      "title": "Design landing page",
+      "description": "Create wireframes and mockups for the new landing page",
+      "status": "in_progress",
+      "priority": "high",
+      "assignee": "Alice Johnson",
+      "due_date": "2026-04-30",
+      "tags": ["design", "frontend"],
+      "created_at": "2026-04-10T09:00:00Z"
+    },
+    {
+      "id": 2,
+      "title": "Set up CI/CD pipeline",
+      "description": "Configure GitHub Actions for automated testing and deployment",
+      "status": "todo",
+      "priority": "high",
+      "assignee": "Bob Smith",
+      "due_date": "2026-05-05",
+      "tags": ["devops", "automation"],
+      "created_at": "2026-04-12T10:30:00Z"
+    },
+    {
+      "id": 3,
+      "title": "Write unit tests",
+      "description": "Achieve 80% code coverage for the auth module",
+      "status": "todo",
+      "priority": "medium",
+      "assignee": "Carol White",
+      "due_date": "2026-05-10",
+      "tags": ["testing", "backend"],
+      "created_at": "2026-04-13T08:15:00Z"
+    },
+    {
+      "id": 4,
+      "title": "Fix login bug",
+      "description": "Resolve the token expiry issue on mobile browsers",
+      "status": "in_progress",
+      "priority": "critical",
+      "assignee": "David Lee",
+      "due_date": "2026-04-24",
+      "tags": ["bug", "auth", "mobile"],
+      "created_at": "2026-04-20T14:00:00Z"
+    },
+    {
+      "id": 5,
+      "title": "Update API documentation",
+      "description": "Document all v2 endpoints using OpenAPI/Swagger",
+      "status": "completed",
+      "priority": "medium",
+      "assignee": "Eva Martinez",
+      "due_date": "2026-04-18",
+      "tags": ["docs", "api"],
+      "created_at": "2026-04-08T11:00:00Z"
+    },
+    {
+      "id": 6,
+      "title": "Database query optimization",
+      "description": "Index slow queries identified in the performance audit",
+      "status": "todo",
+      "priority": "high",
+      "assignee": "Frank Chen",
+      "due_date": "2026-05-08",
+      "tags": ["backend", "performance", "database"],
+      "created_at": "2026-04-15T09:45:00Z"
+    },
+    {
+      "id": 7,
+      "title": "User onboarding flow",
+      "description": "Implement step-by-step onboarding for new users",
+      "status": "completed",
+      "priority": "high",
+      "assignee": "Alice Johnson",
+      "due_date": "2026-04-15",
+      "tags": ["frontend", "ux"],
+      "created_at": "2026-04-01T08:00:00Z"
+    },
+    {
+      "id": 8,
+      "title": "Security audit",
+      "description": "Review codebase for vulnerabilities and apply patches",
+      "status": "todo",
+      "priority": "critical",
+      "assignee": "Bob Smith",
+      "due_date": "2026-05-01",
+      "tags": ["security", "backend"],
+      "created_at": "2026-04-18T13:00:00Z"
+    }
+  ]
